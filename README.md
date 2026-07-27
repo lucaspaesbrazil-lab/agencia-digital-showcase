@@ -183,7 +183,8 @@ num repositório privado. As três skills de terceiros usadas na operação (`fr
 ## Autor
 
 **Lucas Brazil** — performance marketing (Meta Ads, Google Ads).
-lucaspaesbrazil@gmail.com
+
+[LinkedIn](https://www.linkedin.com/in/lucasbrazilmkt/) · lucaspaesbrazil@gmail.com
 
 ## Licença
 
