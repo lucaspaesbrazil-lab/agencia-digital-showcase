@@ -1,0 +1,26 @@
+# Dados de cliente — este repositório é público
+clients/*
+!clients/_template/
+
+# Segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Estado local do Claude Code
+.claude/settings.local.json
+.claude/todos/
+.claude/shell-snapshots/
+.claude/statsig/
+
+# Dependências e build
+node_modules/
+dist/
+build/
+
+# Sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
